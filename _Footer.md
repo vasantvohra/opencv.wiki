@@ -1,0 +1,1 @@
+https://github.com/vasantvohra/opencv.wiki.git
